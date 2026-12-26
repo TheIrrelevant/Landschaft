@@ -2,7 +2,7 @@
 type: bug-tracker
 description: Known visual and functional bugs deferred for later fixes in Landschaft.
 last-updated: 2026-06-30
-last-model: amelia(composer)
+last-model: root(composer)
 last-change: close BUG-001 and BUG-002 after user verification
 ---
 

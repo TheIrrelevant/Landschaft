@@ -10,6 +10,7 @@ last-change: switch LCA output to coded landscape unit source boundaries
 
 ## Unreleased
 
+- The signature of the Senior Developer says root instead of amelia; no code changed.
 - Switched LCA output from LLM-drawn polygons to coded landscape unit layers that prefer source polygon boundaries and explicit `LDU`/`LCP`/`LT`/`RCA` code attributes.
 - Passed imported knowledge-bank mappings through the web and MCP LCA analysis path so reviewed code mappings can drive generated landscape unit codes.
 - Added live LCA run logs in the web panel and matching MCP request-id logs for snapshot preparation, prompt building, Ollama Cloud calls, response parsing, and layer creation.

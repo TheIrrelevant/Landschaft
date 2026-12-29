@@ -1,15 +1,13 @@
 ---
 # type: github-actions-workflow
 # description: Builds and deploys the Landschaft web editor to GitHub Pages.
-# last-updated: 2026-07-02
+# last-updated: 2026-12-30
 # last-model: codex-gpt-5
-# last-change: read hosted MCP backend URL from repository variables
+# last-change: no deploy on a push to main, it replaced the demo
 name: Deploy Pages
 
+# The public demo is deployed by the workflow of the demo branch. A push to main must not replace it.
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:

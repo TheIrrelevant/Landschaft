@@ -10,6 +10,8 @@ last-change: log hosted MCP backend preparation
 
 ## Unreleased
 
+- README: pictures of the 3D and 2D view, the way through the live demo, and the data the demo really holds.
+- A push to `main` no longer deploys GitHub Pages: it replaced the demo, which comes from the `demo` branch.
 - The metadata header of the README stands in a comment, so the page on GitHub starts with the title.
 - Made the MCP HTTP bridge deployable as a hosted backend for GitHub Pages, including public host/port configuration, provider asset serving, Docker support, and Pages backend URL wiring.
 - Added GitHub Pages deployment preparation with a project-site Vite base path and Actions workflow.

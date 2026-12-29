@@ -20,7 +20,13 @@ compatibility: Requires Node.js 22+ and npm 10+. Hosted provider imports require
 
 Landschaft turns georeferenced site data into a working planning canvas. It combines terrain generation, public dataset layers, raster overlays, vector evidence, and draft planning workflows inside a dense GIS-style editor designed for landscape architecture and site analysis.
 
-> Select a safe location. Load terrain and public map evidence. Review the site in 2D and 3D.
+**[Open the live demo](https://theirrelevant.github.io/Landschaft/)** in the browser, no account and no installation: choose "Boulder Flatirons", press "Start import", then switch between 3D and 2D.
+
+![Terrain of the Boulder Flatirons in 3D with contours, land cover, roads, water, buildings and trees; the data layers in the panel at the left](assets/workspace-3d.jpg)
+
+| The site as a plan | Closer: streets, soils and contours |
+| --- | --- |
+| ![2D plan of the same site with all layers](assets/plan-2d.jpg) | ![Detail of the 2D plan](assets/plan-2d-near.jpg) |
 
 ---
 
@@ -47,7 +53,7 @@ The static demo includes every available safe dataset option from the Location D
 | **Transportation** | Road, trail, and transportation line features |
 | **USDA soils** | Soil map unit polygon features |
 | **NLCD land cover** | Clipped provider GeoTIFF raster |
-| **FEMA flood hazard** | Flood hazard layer and provider availability notes |
+| **Structures, buildings, woodland** | Vector features, shown as volumes and trees in 3D |
 
 Raster demo assets are served from:
 

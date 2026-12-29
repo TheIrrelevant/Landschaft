@@ -10,6 +10,7 @@ last-change: log hosted MCP backend preparation
 
 ## Unreleased
 
+- The metadata header of the README stands in a comment, so the page on GitHub starts with the title.
 - Made the MCP HTTP bridge deployable as a hosted backend for GitHub Pages, including public host/port configuration, provider asset serving, Docker support, and Pages backend URL wiring.
 - Added GitHub Pages deployment preparation with a project-site Vite base path and Actions workflow.
 - Kept safe dataset imports running when optional raster exports such as NAIP time out; unavailable rasters now remain as source-reference layers instead of failing the full import.

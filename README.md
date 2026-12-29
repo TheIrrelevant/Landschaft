@@ -1,4 +1,4 @@
----
+<!-- ---metadata---
 name: landschaft
 description: >
   Vector-first landscape planning editor for terrain generation, safe public
@@ -12,7 +12,7 @@ metadata:
   status: active-demo
   last-updated: 2026-07-02
 compatibility: Requires Node.js 22+ and npm 10+. Hosted provider imports require a Landschaft MCP HTTP backend.
----
+-->
 
 # Landschaft
 
